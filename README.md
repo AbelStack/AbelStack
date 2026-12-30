@@ -70,17 +70,6 @@
 </div>
 
 
-## <img src="https://api.iconify.design/lucide/bar-chart-3.svg?color=%236F3AFF" width="24" height="24" /> GitHub Stats
-
-<div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=AbelStack&theme=aura" alt="GitHub Stats" width="48%" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=AbelStack&theme=aura" alt="Top Languages" width="48%" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=AbelStack&theme=aura&hide_border=true&background=0D1117&ring=6F3AFF&fire=FF5C00&currStreakLabel=E4B1FF&sideLabels=C3B1E1" alt="GitHub Streak" />
-</div>
-
 ## <img src="https://api.iconify.design/lucide/handshake.svg?color=%236F3AFF" width="24" height="24" /> Let's Connect
 
 <p align="center">
