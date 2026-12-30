@@ -42,7 +42,7 @@
 
   ### <img src="https://api.iconify.design/lucide/flame.svg?color=%236F3AFF" width="20" height="20" /> Primary Skills
 
-  ![JavaScript](https://img.shields.io/badge/JavaScript-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black&labelColor=black)
+  ![JavaScript](https://img.shields.io/badge/JavaScript-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=F7DF1E&labelColor=black)
   ![PHP](https://img.shields.io/badge/PHP-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white&labelColor=black)
   ![Python](https://img.shields.io/badge/Python-%233776AB.svg?style=for-the-badge&logo=python&logoColor=white&labelColor=black)
   ![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white&labelColor=black)
@@ -73,8 +73,8 @@
 ## <img src="https://api.iconify.design/lucide/bar-chart-3.svg?color=%236F3AFF" width="24" height="24" /> GitHub Stats
 
 <div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=AbelStack&theme=aura" alt="GitHub Stats" height="170" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=AbelStack&theme=aura" alt="Top Languages" height="170" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=AbelStack&theme=aura" alt="GitHub Stats" width="48%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=AbelStack&theme=aura" alt="Top Languages" width="48%" />
 </div>
 
 <div align="center">
